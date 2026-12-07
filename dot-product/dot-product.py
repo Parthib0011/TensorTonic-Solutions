@@ -7,4 +7,5 @@ def dot_product(x: list, y: list) -> float:
     # Write code here
     x = np.asarray(x)
     y = np.asarray(y)
-    return float(np.dot(x,y))
+    dot_product = np.dot(x,y)
+    return dot_product
